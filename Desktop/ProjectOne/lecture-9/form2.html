@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Job Application</h2>
+    <form >
+        <label for="name">Name:</label>
+        <br>
+        <input type="text" id="name" name="name" placeholder="Enter your name">
+        <br>
+        <br>
+
+
+        <label for="email">Email</label>
+        <br>
+        <input type="email" name="email" id="email" placeholder="Enter your email address">
+        <br>
+        <br>
+
+        <label for="phone">Phone</label>
+        <br>
+        <input type="phone" name="phone" id="phone" placeholder="Enter your mobile number">
+        <br>
+        <br>
+        <label for="fileupload">Resume:</label>
+        <br>
+        <input type="file" name="fileupload" id="fileupload">
+        <br>
+        <br>
+        <label for="counter">Experience (in years)</label>
+        <input type="number" name="counter" id="counter" min="0" max="50">
+
+        <fieldset>
+            <legend>Skills</legend>
+
+            <label for="html">Html</label>
+            <input type="checkbox" id="html" name="html">
+
+            <label for="html">Html</label>
+            <input type="checkbox" id="html" name="html">
+
+            <label for="CSS">CSS</label>
+            <input type="checkbox" id="css" name="css">
+
+        </fieldset>
+        <label for="middleschool">Highest Education</label>
+        <br>
+        <select name="highestEducation" id="highestEducation" required>
+            <option value="" disabled selected>Choose the qualification</option>
+            <option value="highschool">Highschool</option>
+            <option value="secondaryschool">Secondaryschool</option>
+            <option value="middleschool">Degree</option>
+        </select>
+        <br>
+        <br>
+
+
+       <label for="calendra">Calendra:</label>
+       <input type="date" name="date" id="calendra">
+
+       <fieldset>
+        <legend>Availability</legend>
+
+        <div></div>
+
+        <label for="full time">Full time:</label>
+        <input type="radio" name="Time" id="full time">
+    </div>
+
+    <div>
+        
+        <label for="part time">Part time:</label>
+        <input type="radio" name="Time" id="part time">
+    </div>
+
+       </fieldset>
+
+       <label for="textarea1">Additional Comments</label>
+       <br>
+
+       <textarea name="textarea1" id="textarea1" placeholder="Enter the text here" cols="30" rows="30" ></textarea>
+
+
+
+
+        
+    </form>
+</body>
+</html>

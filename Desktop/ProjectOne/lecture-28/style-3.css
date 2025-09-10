@@ -1,0 +1,57 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #333; /* Dark background for better contrast */
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 15px;
+    width: 80%;
+    height: 60%;
+    padding: 1rem;
+    background-color: #333;
+}
+
+.items {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    height: 100%;
+}
+
+.header {
+   
+    background-color: rgba(241, 118, 46, 0.86);
+}
+
+.orange {
+    background-color: #FF6F61;
+}
+
+.orange-light {
+    background-color: #FFB347;
+}
+
+.teal {
+    background-color: #17A589;
+}
+
+.teal-light {
+    background-color: #48C9B0;
+}
+.blue {
+    background-color: #17A589;
+}
